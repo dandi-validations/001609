@@ -1,0 +1,81 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:51:31,232 [    INFO] Validating 49 files
+2026-12-13 04:51:39,759 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:51:39,833 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:51:40,178 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:51:40,356 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:51:40,620 [    INFO] [1/49] sub-Dmet-front-5/sub-Dmet-front-5_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:40,622 [    INFO] [2/49] sub-Dmel-top-5/sub-Dmel-top-5_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:40,976 [    INFO] [3/49] sub-Dmoj-top-3/sub-Dmoj-top-3_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:41,205 [    INFO] [4/49] sub-Dmel-front-3/sub-Dmel-front-3_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:41,236 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:51:41,399 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:51:41,430 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:51:41,431 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:51:42,117 [    INFO] [5/49] sub-Dmoj-front-2/sub-Dmoj-front-2_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:42,194 [    INFO] [6/49] sub-Dper-top-2/sub-Dper-top-2_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:42,227 [    INFO] [7/49] sub-Dmoj-top-1/sub-Dmoj-top-1_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:42,245 [    INFO] [8/49] sub-Dper-front-3/sub-Dper-front-3_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:43,410 [    INFO] [9/49] sub-Dper-top-4/sub-Dper-top-4_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:43,474 [    INFO] [10/49] sub-Dmoj-wrig-tpn5-front/sub-Dmoj-wrig-tpn5-front_ses-supplemental_ophys.nwb: 1 issue
+2026-12-13 04:51:43,664 [    INFO] [11/49] sub-Dper-top-1/sub-Dper-top-1_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:44,279 [    INFO] [12/49] sub-Dmel-front-1/sub-Dmel-front-1_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:44,944 [    INFO] [13/49] sub-Dmel-top-1/sub-Dmel-top-1_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:45,215 [    INFO] [14/49] sub-Dmoj-front-5/sub-Dmoj-front-5_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:45,427 [    INFO] [15/49] sub-Dmet-front-4/sub-Dmet-front-4_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:45,607 [    INFO] [16/49] sub-Dmel-front-5/sub-Dmel-front-5_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:45,921 [    INFO] [17/49] sub-Dmoj-top-4/sub-Dmoj-top-4_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:46,222 [    INFO] [18/49] sub-Dmoj-top-5/sub-Dmoj-top-5_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:46,277 [    INFO] [19/49] sub-Dmel-top-3/sub-Dmel-top-3_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:46,927 [    INFO] [20/49] sub-Dmet-top-2/sub-Dmet-top-2_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:47,671 [    INFO] [21/49] sub-Dmoj-TPN6/sub-Dmoj-TPN6_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:47,773 [    INFO] [22/49] sub-Dmoj-front-4/sub-Dmoj-front-4_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:48,152 [    INFO] [23/49] sub-Dmet-top-4/sub-Dmet-top-4_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:48,601 [    INFO] [24/49] sub-Dmet-front-3/sub-Dmet-front-3_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:48,620 [    INFO] [25/49] sub-Dper-front-1/sub-Dper-front-1_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:48,867 [    INFO] [26/49] sub-Dper-strain-tpn5-front/sub-Dper-strain-tpn5-front_ses-supplemental_ophys.nwb: 1 issue
+2026-12-13 04:51:49,010 [    INFO] [27/49] sub-Dmel-front-2/sub-Dmel-front-2_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:49,618 [    INFO] [28/49] sub-Dmet-top-3/sub-Dmet-top-3_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:50,620 [    INFO] [29/49] sub-Dmoj-TPN1b/sub-Dmoj-TPN1b_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:50,623 [    INFO] [30/49] sub-Dmet-front-2/sub-Dmet-front-2_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:50,976 [    INFO] [31/49] sub-Dmet-top-1/sub-Dmet-top-1_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:51,510 [    INFO] [32/49] sub-Dmel-EGstrain-tpn5-front/sub-Dmel-EGstrain-tpn5-front_ses-supplemental_ophys.nwb: 1 issue
+2026-12-13 04:51:51,771 [    INFO] [33/49] sub-Dmel-top-2/sub-Dmel-top-2_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:51,908 [    INFO] [34/49] sub-Dper-strain-tpn5-top/sub-Dper-strain-tpn5-top_ses-supplemental_ophys.nwb: 1 issue
+2026-12-13 04:51:51,962 [    INFO] [35/49] sub-Dmel-EGstrain-tpn5-top/sub-Dmel-EGstrain-tpn5-top_ses-supplemental_ophys.nwb: 1 issue
+2026-12-13 04:51:52,162 [    INFO] [36/49] sub-Dmoj-TPN1a/sub-Dmoj-TPN1a_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:53,475 [    INFO] [37/49] sub-Dper-front-5/sub-Dper-front-5_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:53,531 [    INFO] [38/49] sub-Dper-top-3/sub-Dper-top-3_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:53,592 [    INFO] [39/49] sub-Dmel-front-4/sub-Dmel-front-4_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:54,121 [    INFO] [40/49] sub-Dmoj-top-2/sub-Dmoj-top-2_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:54,684 [    INFO] [41/49] sub-Dper-top-5/sub-Dper-top-5_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:54,813 [    INFO] [42/49] sub-Dmel-top-4/sub-Dmel-top-4_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:54,818 [    INFO] [43/49] sub-Dper-front-4/sub-Dper-front-4_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:54,840 [    INFO] [44/49] sub-Dmet-front-1/sub-Dmet-front-1_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:56,530 [    INFO] [45/49] sub-Dmet-top-5/sub-Dmet-top-5_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:56,577 [    INFO] [46/49] sub-Dmoj-front-3/sub-Dmoj-front-3_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:56,647 [    INFO] [47/49] sub-Dmoj-front-1/sub-Dmoj-front-1_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:56,819 [    INFO] [48/49] sub-Dmoj-wrig-tpn5-top/sub-Dmoj-wrig-tpn5-top_ses-supplemental_ophys.nwb: 1 issue
+2026-12-13 04:51:57,348 [    INFO] [49/49] sub-Dper-front-2/sub-Dper-front-2_ses-main_ophys.nwb: 1 issue
+2026-12-13 04:51:58,289 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 98
+By severity:
+  WARNING: 49
+  INFO: 49
+By validator:
+  dandi: 49
+  nwbinspector: 49
+By standard:
+  DANDI-LAYOUT: 49
+  N/A: 49
+2026-12-13 04:51:58,289 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.51.29Z-4084.log
+2026-12-13 04:51:58,868 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.51.58Z-16409.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
