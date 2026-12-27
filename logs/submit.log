@@ -1,0 +1,208 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-27T14:09:56+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-27T14:09:56+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001609 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001609 --output ./derivatives bash './code/run.sh' '.' '001609' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001609/draft/dandiset.yaml?versionId=NHDPkw4o7J3M_4zbt8P3k5gome2_jeGm'"...
+2026-12-27T14:09:56+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001609 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-front-1/sub-Dper-front-1_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-front-2/sub-Dper-front-2_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-front-3/sub-Dper-front-3_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-front-4/sub-Dper-front-4_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-front-5/sub-Dper-front-5_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-top-1/sub-Dper-top-1_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-top-2/sub-Dper-top-2_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-top-3/sub-Dper-top-3_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-top-4/sub-Dper-top-4_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-top-5/sub-Dper-top-5_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-front-1/sub-Dmoj-front-1_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-front-2/sub-Dmoj-front-2_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-front-3/sub-Dmoj-front-3_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-front-4/sub-Dmoj-front-4_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-front-5/sub-Dmoj-front-5_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-top-1/sub-Dmoj-top-1_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-top-2/sub-Dmoj-top-2_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-top-3/sub-Dmoj-top-3_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-top-4/sub-Dmoj-top-4_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-top-5/sub-Dmoj-top-5_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmet-front-1/sub-Dmet-front-1_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmet-front-2/sub-Dmet-front-2_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmet-front-3/sub-Dmet-front-3_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmet-front-4/sub-Dmet-front-4_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmet-front-5/sub-Dmet-front-5_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmet-top-1/sub-Dmet-top-1_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmet-top-2/sub-Dmet-top-2_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmet-top-3/sub-Dmet-top-3_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmet-top-4/sub-Dmet-top-4_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmet-top-5/sub-Dmet-top-5_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-front-1/sub-Dmel-front-1_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-front-2/sub-Dmel-front-2_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-front-3/sub-Dmel-front-3_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-front-4/sub-Dmel-front-4_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-front-5/sub-Dmel-front-5_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-top-1/sub-Dmel-top-1_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-top-2/sub-Dmel-top-2_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-top-3/sub-Dmel-top-3_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-top-4/sub-Dmel-top-4_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-top-5/sub-Dmel-top-5_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-EGstrain-tpn5-front/sub-Dmel-EGstrain-tpn5-front_ses-supplemental_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmel-EGstrain-tpn5-top/sub-Dmel-EGstrain-tpn5-top_ses-supplemental_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-wrig-tpn5-front/sub-Dmoj-wrig-tpn5-front_ses-supplemental_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-wrig-tpn5-top/sub-Dmoj-wrig-tpn5-top_ses-supplemental_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-strain-tpn5-front/sub-Dper-strain-tpn5-front_ses-supplemental_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dper-strain-tpn5-top/sub-Dper-strain-tpn5-top_ses-supplemental_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-TPN1a/sub-Dmoj-TPN1a_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-TPN1b/sub-Dmoj-TPN1b_ses-main_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001609/sub-Dmoj-TPN6/sub-Dmoj-TPN6_ses-main_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 49)
+Registered 49 of 49 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001609 (--missing-file-content=stream, -J 8) ===
+2026-12-27 14:10:05,149 [    INFO] Validating 49 files
+2026-12-27 14:10:16,642 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:10:17,447 [    INFO] [1/49] sub-Dmoj-TPN6/sub-Dmoj-TPN6_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:17,498 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:10:18,168 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:10:18,194 [    INFO] [2/49] sub-Dmoj-top-1/sub-Dmoj-top-1_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:18,311 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:10:18,426 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:10:18,473 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:10:18,586 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:10:18,799 [    INFO] [3/49] sub-Dmel-front-3/sub-Dmel-front-3_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:18,891 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 14:10:18,999 [    INFO] [4/49] sub-Dmet-front-2/sub-Dmet-front-2_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:19,095 [    INFO] [5/49] sub-Dmoj-front-3/sub-Dmoj-front-3_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:19,104 [    INFO] [6/49] sub-Dmel-front-2/sub-Dmel-front-2_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:19,254 [    INFO] [7/49] sub-Dper-front-2/sub-Dper-front-2_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:19,553 [    INFO] [8/49] sub-Dmoj-front-1/sub-Dmoj-front-1_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:20,060 [    INFO] [9/49] sub-Dmoj-wrig-tpn5-front/sub-Dmoj-wrig-tpn5-front_ses-supplemental_ophys.nwb: 1 issue
+2026-12-27 14:10:20,774 [    INFO] [10/49] sub-Dmet-top-5/sub-Dmet-top-5_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:21,252 [    INFO] [11/49] sub-Dmel-top-4/sub-Dmel-top-4_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:21,570 [    INFO] [12/49] sub-Dper-top-1/sub-Dper-top-1_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:22,062 [    INFO] [13/49] sub-Dmoj-top-2/sub-Dmoj-top-2_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:22,300 [    INFO] [14/49] sub-Dmoj-front-4/sub-Dmoj-front-4_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:22,320 [    INFO] [15/49] sub-Dper-front-5/sub-Dper-front-5_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:22,434 [    INFO] [16/49] sub-Dmel-top-1/sub-Dmel-top-1_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:22,589 [    INFO] [17/49] sub-Dmel-top-3/sub-Dmel-top-3_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:23,553 [    INFO] [18/49] sub-Dmel-front-1/sub-Dmel-front-1_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:23,950 [    INFO] [19/49] sub-Dper-top-2/sub-Dper-top-2_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:24,228 [    INFO] [20/49] sub-Dmet-front-1/sub-Dmet-front-1_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:24,681 [    INFO] [21/49] sub-Dmoj-TPN1b/sub-Dmoj-TPN1b_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:24,710 [    INFO] [22/49] sub-Dmoj-TPN1a/sub-Dmoj-TPN1a_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:25,129 [    INFO] [23/49] sub-Dmel-EGstrain-tpn5-top/sub-Dmel-EGstrain-tpn5-top_ses-supplemental_ophys.nwb: 1 issue
+2026-12-27 14:10:25,399 [    INFO] [24/49] sub-Dmoj-front-2/sub-Dmoj-front-2_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:25,553 [    INFO] [25/49] sub-Dper-top-5/sub-Dper-top-5_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:26,359 [    INFO] [26/49] sub-Dper-strain-tpn5-front/sub-Dper-strain-tpn5-front_ses-supplemental_ophys.nwb: 1 issue
+2026-12-27 14:10:26,574 [    INFO] [27/49] sub-Dmel-front-4/sub-Dmel-front-4_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:26,958 [    INFO] [28/49] sub-Dmet-top-3/sub-Dmet-top-3_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:27,596 [    INFO] [29/49] sub-Dper-top-3/sub-Dper-top-3_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:27,609 [    INFO] [30/49] sub-Dper-front-3/sub-Dper-front-3_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:27,883 [    INFO] [31/49] sub-Dmet-top-4/sub-Dmet-top-4_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:28,013 [    INFO] [32/49] sub-Dper-front-4/sub-Dper-front-4_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:28,283 [    INFO] [33/49] sub-Dmet-front-4/sub-Dmet-front-4_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:29,118 [    INFO] [34/49] sub-Dmel-top-2/sub-Dmel-top-2_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:29,292 [    INFO] [35/49] sub-Dper-front-1/sub-Dper-front-1_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:29,870 [    INFO] [36/49] sub-Dper-strain-tpn5-top/sub-Dper-strain-tpn5-top_ses-supplemental_ophys.nwb: 1 issue
+2026-12-27 14:10:30,334 [    INFO] [37/49] sub-Dmet-top-2/sub-Dmet-top-2_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:30,517 [    INFO] [38/49] sub-Dper-top-4/sub-Dper-top-4_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:30,627 [    INFO] [39/49] sub-Dmoj-front-5/sub-Dmoj-front-5_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:30,778 [    INFO] [40/49] sub-Dmoj-top-4/sub-Dmoj-top-4_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:30,931 [    INFO] [41/49] sub-Dmel-EGstrain-tpn5-front/sub-Dmel-EGstrain-tpn5-front_ses-supplemental_ophys.nwb: 1 issue
+2026-12-27 14:10:31,916 [    INFO] [42/49] sub-Dmoj-wrig-tpn5-top/sub-Dmoj-wrig-tpn5-top_ses-supplemental_ophys.nwb: 1 issue
+2026-12-27 14:10:32,110 [    INFO] [43/49] sub-Dmel-top-5/sub-Dmel-top-5_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:32,629 [    INFO] [44/49] sub-Dmel-front-5/sub-Dmel-front-5_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:32,779 [    INFO] [45/49] sub-Dmoj-top-3/sub-Dmoj-top-3_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:33,000 [    INFO] [46/49] sub-Dmoj-top-5/sub-Dmoj-top-5_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:33,060 [    INFO] [47/49] sub-Dmet-top-1/sub-Dmet-top-1_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:33,311 [    INFO] [48/49] sub-Dmet-front-3/sub-Dmet-front-3_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:33,340 [    INFO] [49/49] sub-Dmet-front-5/sub-Dmet-front-5_ses-main_ophys.nwb: 1 issue
+2026-12-27 14:10:34,702 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 98
+By severity:
+  WARNING: 49
+  INFO: 49
+By validator:
+  dandi: 49
+  nwbinspector: 49
+By standard:
+  DANDI-LAYOUT: 49
+  N/A: 49
+2026-12-27 14:10:34,702 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-14.10.02Z-4136.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-27 14:10:35,538 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-14.10.35Z-16468.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001609/001609/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001609/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-27T14:10:41+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001609 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001609 --output ./derivatives bash './code/run.sh' '.' '001609' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001609/draft/dandiset.yaml?versionId=NHDPkw4o7J3M_4zbt8P3k5gome2_jeGm'
+Log files location: ./logs/duct_
+Wall Clock Time: 44.882 sec
+Memory Peak Usage (RSS): 2.0 GB
+Memory Average Usage (RSS): 1.2 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 250.8 GB
+Memory Peak Percentage: 11.40%
+Memory Average Percentage: 6.66%
+CPU Peak Usage: 509.40%
+Average CPU Usage: 255.64%
+
